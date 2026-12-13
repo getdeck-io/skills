@@ -2,6 +2,8 @@
 
 Free agent skills from [Deck](https://getdeck.io) for product-led founders.
 
+[Deck](https://getdeck.io) is an AI agent that increases customer lifetime value. It helps product-led teams decide what to build next from real customer evidence — bringing together customer signals, company context, competitor intelligence, and work already in flight — then prioritizes the highest-leverage opportunities, specs them for coding agents, and iterates after release.
+
 Each skill is a folder under `skills/` with a `SKILL.md`. They work with Claude Code, Codex, Cursor and other agents that support the open skills format.
 
 ## Skills
@@ -10,6 +12,7 @@ Each skill is a folder under `skills/` with a `SKILL.md`. They work with Claude 
 |---|---|
 | [score-my-startup](skills/score-my-startup/SKILL.md) | Scores your startup 1-5 on the 9 traits shared by 16 of 2026's fastest-growing startups, finds your weakest one, and gives you the move to steal and one thing to do this week. Every claim is sourced. |
 | [ai-first-ideation](skills/ai-first-ideation/SKILL.md) | Generates AI-first product ideas grounded in your real customer evidence — ways AI does the work instead of another dashboard. Each idea gets how it works, outcome vs today, evidence, risks and an effort estimate. |
+| [xQc-megacooking](skills/xQc-megacooking/SKILL.md) | Rewrites a normal, polite, or underspecified prompt (`/xQc-megacooking [your prompt]`) into an xQc-style high-leverage prompt that keeps every real requirement and adds his parallelization, sharp scope, vibe, and quality bar. |
 
 ## Install
 
@@ -17,11 +20,13 @@ With [skills.sh](https://skills.sh):
 
 ```bash
 npx skills add getdeck-io/skills --skill score-my-startup
+npx skills add getdeck-io/skills --skill ai-first-ideation
+npx skills add getdeck-io/skills --skill xQc-megacooking
 ```
 
-Or copy the `skills/score-my-startup` folder into your agent's skills directory (for Claude Code: `~/.claude/skills/`).
+Or copy a folder from `skills/` into your agent's skills directory (for Claude Code: `~/.claude/skills/`).
 
-Then ask your agent: "Score my startup."
+Then ask your agent: "Score my startup.", paste customer evidence and ask how AI could fix it, or run `/xQc-megacooking` with a normal prompt.
 
 ---
 Built by [Matt Teixeira](https://x.com/matt_teeixeira)
